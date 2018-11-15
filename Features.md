@@ -17,4 +17,5 @@ A list of the KA extension's current features
 * Adds back broken KA features like hovercards on profile pages, centred program titles
 * Adds the ability to remove your votes from a program after voting
 * Adds the ability to create a custom location, AKA the "Location Hack"
-* 
+* Adds the ability to delete notifications 
+* Adds the ability to duplicate your badges in the profile showcase
