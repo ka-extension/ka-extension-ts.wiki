@@ -13,7 +13,7 @@ A list of the KA extension's current features
 * Adds information about a program, such as date created and whether the program has been hidden from the hotlist or been guardian approved.
 * Adds the amount of flags on a program to the flag button, and hovering on the button will show the flag reasons
 * Adds a report button to profile and project pages, which reports the program to guardians faster than flagging
-* Adds information like datejoined, total votes recieved, total badges and more to profile pages 
+* Adds information like date joined, total votes received, total badges and more to profile pages 
 * Adds back broken KA features like hovercards on profile pages, centred program titles
 * Adds the ability to remove your votes from a program after voting
 * Adds the ability to create a custom location, AKA the "Location Hack"
