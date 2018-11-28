@@ -1,7 +1,7 @@
 A list of the KA extension's current features
 
 
-* Dark theme for the live editor
+* Live editor settings, with multiple themes, tab/spaces spacing, and auto-completion
 * Copy link button to copy a shortened project link
 * The ability to edit comments on KA
 * View links to comments in someone's discussion history
